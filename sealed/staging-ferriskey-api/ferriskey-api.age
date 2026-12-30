@@ -1,0 +1,12 @@
+{
+ "ciphertext": "-----BEGIN AGE ENCRYPTED FILE-----\nYWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBSN2pjSjNDZFNzeVhEVFJC\na2p6WTRVYmF0cEpQbmZoU1hzRXhSNjFsZ2g4CjVmVVlmR1NPL01xQVlHMkVEYmdV\nTFE1SVNpVEU3SS9YM1VzZzVRMnF0ZVUKLS0tIEFpTEpkVkVtQ0NlbkhqQlpaVlpz\naEF6eXRYSXZwOGZ6bzFiQjJnY1VMVzAKut5yNlQa8knLx2ANOEbwNbjltyz8OmHw\nW6j+1UWVvUPZGboDi8ll3RPn8jX1E/MZ22Cpq+S/M1LMN3bFQouF4yismO5iN/bu\nQbN2lNBHT9GU4EM9twZpdAnGBLxdGeMzjXo9v3cv6K/Fknwfqvpgf2noV7HSBfYW\ngHToObW04GVYU0CAaHyTQCzdJU6osH3vNuiK6i8K6UuefvvaNPKhhFE7sag0CJ2m\nReI26lGaOUWU2XQNR0ljRw+IPnGuoZXEa49OwSSNjzusWyiX2BXOpt4Z0pPoYNeQ\nKElZJ7Dv1JzttiApoQVOKzmmQwiDsGu9gSwcz+40Zxohc4YJTVM0ciphrT1tv275\nSvzlcxqZGYdHyuAHLfZUUYTkiacKdL/GoEU5nOFAsQy6vs6MN3rFm29O3q6OMD/Z\nZ9SHlpF6TC14iwIz/wg9DMSE90Z7kgRDZHLZl6bYxcDjm9AsgM1zZJGLlwe+qqa7\nQchG5XWcE/yTvfEnBfOgX+OAVPiD0SsulfPF429UD9N0s1Yxz+jfjzh+D3d4AU+E\n0WiixMVrOg4KB7+E0Ne/OEFajXIBMFmLC3qlzRaxMwPShoTcff311lHwTbahCzBP\nNl0=\n-----END AGE ENCRYPTED FILE-----\n",
+ "contract_digest": "sha256:32a974847196e3f119b088d83d01c64b6b83cfcfbdb74d5ed2edc3be6b6e0f11",
+ "created_at": "2026-12-30T10:12:02Z",
+ "env": "staging-ferriskey-api",
+ "product": "ferriskey-api",
+ "recipients": [
+  "age1vze4uku5cms5mudlqslgpmvhhgkxp4kaeku4eevn3zs6pmq6952s0drvp6"
+ ],
+ "revision": 1798625522,
+ "schema": "opv-sealed/v1"
+}
