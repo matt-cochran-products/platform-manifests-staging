@@ -1,0 +1,12 @@
+{
+ "ciphertext": "-----BEGIN AGE ENCRYPTED FILE-----\nYWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBMVll2NkhsUTNQMS9ncmJR\nS2Z1c2UyN0RkY1N5bk01eWFSem9oQTh0amlrCjhhdnRDVUgrL1B1Z1NReGlnb3VU\nMXEvZU5iQUR6a1FYUndqSFduMkZHVFkKLS0tIDNKOUpXNGN2T3NFQ0dGMUZnUlBr\nN3pIZ2EyVjFJcC9MYnM1ZC92cFdHZm8KKubAzjxi/dP1fhl8qq3rvmBaByotRtRq\nD8NrbbdwS75M+Mg0/1tRlpPFt7h5xtOOGkCl5zolg0ZA9vvYBW7rD2YoYylf1BwL\ncjcGaB+kPue+UxhqkA29ItIE3W9U6+HnA95yn/PSIpTV9RLC7E5u7F9k0nFjmjzM\nGS/hLNSuJlWCPu7ilSdqxjMs9n1gy+AchzDxjR2l1uJHAvwhA91YOPQrUDzBzCRf\nyUFvVAajWEHsvW8X7rYi34mDXZcothA+qsdaWAM/j9V0VPQ8j2zCSYxJc4PjtbVP\naW9ErNNMl5LvaF+tiAa9ClbTrnoJf/CRvmMqFNyTabU2mn12oxAdrck+C0OTRuOQ\nSI8lHQAseckQw7RqlxCRSxXFTHiKTEvtNmFGjQxZCTX8mV4uwk3pPWkXjfeYzQ4o\nfOvQ3/gDxTcocFWBrDypLRKaOXegw5bxM8MyRsh4YR5rUs3citSzxQdFe0qXfF2d\ntbbKA+S6cSdpCGdCXdfCO3DTjtxM1V6SkqKf3ZRzKPCIJH0QMQdJgRMs2mMU9rdo\n8/t1NNv+vkXO1V3RTYIBrUmiFoZmu4yxloi1pv1bMxwqmJJJbjGkl0GffzxBP3aS\n2HcdFK9X1F90z16gQeS0BcqEwYAjXWt2MVf6pcnKCbmscn9SpmIu2+htqM2Yv2Ci\nluZRjNWK/w==\n-----END AGE ENCRYPTED FILE-----\n",
+ "contract_digest": "sha256:f4c6e12ced50008be7fd730763b64f912f0713574058c5053dce8efb1bb853f5",
+ "created_at": "2027-01-01T15:32:42Z",
+ "env": "staging-billing-pilot",
+ "product": "billing-pilot",
+ "recipients": [
+  "age1vze4uku5cms5mudlqslgpmvhhgkxp4kaeku4eevn3zs6pmq6952s0drvp6"
+ ],
+ "revision": 1798817562,
+ "schema": "opv-sealed/v1"
+}
